@@ -1,0 +1,15 @@
+name: chemotherapy_toxicity_monitor_dart_frog_v2026_150_92
+description: Cancer Chemotherapy Regimen & Toxicity Monitor engineered with Dart / Server-side Dart Frog Microservices
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  provider: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
